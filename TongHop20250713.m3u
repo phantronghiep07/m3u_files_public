@@ -1,0 +1,111 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="boxmovie1" group-title="Box 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/BOXMOVIE1.jpg", Box Movie 1
+https://sgchill.io.vn/360/159/index.m3u8
+#EXTINF:-1 group-title="Box 1" tvg-logo="https://tvbaw-na.s3.us-west-1.amazonaws.com/hb/TVB%20Vietnam%20Banner_Side.jpg", TVB VIET NAM
+https://amg01868-amg01868c3-tvbanywhere-us-4491.playouts.now.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 group-title="Box 1" tvg-logo="https://img-zlr1.tv360.vn/image1/2025/03/24/23/1742835081398/4e6776be1efd_640_360.png", Phim Au My
+https://sgchill.io.vn/360/9903/index.m3u8
+#EXTINF:-1 tvg-id="manhd" group-title="Box 1" tvg-logo="https://img-zlr1.tv360.vn/image1/2021/08/02/18/1627902182400/125faee2618c_640_360.png", Man
+https://sgchill.io.vn/360/237/index.m3u8
+#EXTINF:-1 tvg-id="boxhits" group-title="Box 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/BOXHITS.jpg", Box Hits
+https://sgchill.io.vn/360/239/index.m3u8
+#EXTINF:-1 tvg-id="kix" group-title="Box 1" tvg-logo="https://static.wikia.nocookie.net/logos/images/2/26/KIX.png/revision/latest/scale-to-width-down/1200?cb=20211017094335&path-prefix=vi", KIX HD
+https://live.fptplay53.net/fnxhd2/kixhd_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:-1 tvg-id="planetearthhd" group-title="Box 1" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600823484363/34cadc4f9c06_640_360.png", Planet Earth
+https://sgchill.io.vn/360/135/index.m3u8
+#EXTINF:-1 tvg-id="drfithd" group-title="Box 1" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822429190/7b74ab00eb3e_640_360.png", Dr.Fit
+https://sgchill.io.vn/360/162/index.m3u8
+#EXTINF:-1 tvg-id="hollywoodclassics" group-title="Box 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/HollywoodClassic.jpg", Hollywood Classics
+https://sgchill.io.vn/360/160/index.m3u8
+#EXTINF:-1 tvg-id="inthebox" group-title="Box 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/INTHEBOX.jpg", In The Box
+https://sgchill.io.vn/360/235/index.m3u8
+#EXTINF:-1 tvg-id="warnertvhd" group-title="Box 2" tvg-logo="https://xem.truyenhinh.click/Logo/warnertvhd/DoiTac-CuongHeHe", Warner TV
+https://xem.TruyenHinh.Click/CuongHeHe/warnertvhd/DoiTac.m3u8
+#EXTINF:-1 tvg-id="kix" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/kix/KenhCoBan", Kix
+https://xem.TruyenHinh.Click/CoBan/kix/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="box-hits" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/box-hits/KenhCoBan", Box Hits
+https://xem.TruyenHinh.Click/CoBan/box-hits/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="box-movie-1-hd" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/box-movie-1-hd/KenhCoBan", Box Movie 1 HD
+https://xem.TruyenHinh.Click/CoBan/box-movie-1-hd/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="outdoor-hd" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/outdoor-hd/KenhCoBan", Outdoor HD
+https://xem.TruyenHinh.Click/CoBan/outdoor-hd/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="dr-fit-hd" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/dr-fit-hd/KenhCoBan", Dr Fit HD
+https://xem.TruyenHinh.Click/CoBan/dr-fit-hd/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="planet-earth-hd" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/planet-earth-hd/KenhCoBan", Planet Earth HD
+https://xem.TruyenHinh.Click/CoBan/planet-earth-hd/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="davinci-hd" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/davinci-hd/KenhCoBan", DaVinci HD
+https://xem.TruyenHinh.Click/CoBan/davinci-hd/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="hollywood-classic-hd" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/hollywood-classic-hd/KenhCoBan", Hollywood Classic HD
+https://xem.TruyenHinh.Click/CoBan/hollywood-classic-hd/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="hbohd" group-title="Box 2" tvg-logo="https://xem.truyenhinh.click/Logo/hbohd/DoiTac-CuongHeHe", HBO
+https://xem.TruyenHinh.Click/CuongHeHe/hbohd/DoiTac.m3u8
+#EXTINF:-1 tvg-id="discoveryhd" group-title="Box 2" tvg-logo="https://xem.truyenhinh.click/Logo/discoveryhd/DoiTac-CuongHeHe", Discovery Channel
+https://xem.TruyenHinh.Click/CuongHeHe/discoveryhd/DoiTac.m3u8
+#EXTINF:-1 tvg-id="in-the-box" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/in-the-box/KenhCoBan", In The Box
+https://xem.TruyenHinh.Click/CoBan/in-the-box/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="music-box" group-title="Box 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/music-box/KenhCoBan", Music box
+https://xem.TruyenHinh.Click/CoBan/music-box/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="onviegiaitri" group-title="Giai tri 1" tvg-logo="https://i.ytimg.com/vi/fyT_xa-g-Pk/hq720.jpg", ON Vie Giai tri
+https://sgchill.io.vn/360/180/index.m3u8
+#EXTINF:-1 tvg-id="sctv4k" group-title="Giai tri 1" tvg-logo="https://raw.githubusercontent.com/vuminhthanh12/vuminhthanh12/refs/heads/main/SCTV4K.webp", SCTV4K
+https://z215ymcm4tliv.vcdn.cloud/s97/hls/sctv4k/index.m3u8
+#EXTINF:-1 tvg-id="bbcearth" group-title="Giai tri 1" tvg-logo="https://i.ytimg.com/vi/0jFG4yuzMRo/maxresdefault.jpg", BBC Earth
+https://1.org.vn/bbcearth
+#EXTINF:-1 tvg-id="onphimviet" group-title="Phim VN 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ONPHIMVIET.jpg/1600px-ONPHIMVIET.jpg", ON Phim Viet
+https://sgchill.io.vn/360/175/index.m3u8
+#EXTINF:-1 tvg-id="onmovies" group-title="Phim VN 1" tvg-logo="https://i.ytimg.com/vi/NZablQM-L9g/maxresdefault.jpg", On Movies - You TV
+https://sgchill.io.vn/360/181/index.m3u8
+#EXTINF:-1 tvg-id="htvcplushd" group-title="Phim VN 1" tvg-logo="https://img-zlr1.tv360.vn/image1/2020/12/25/10/160886616399/c002b68d052e_640_360.png", HTVC Plus HD
+https://live.fptplay53.net/epzhd1/htvcplus_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="htvcphimhd" group-title="Phim VN 1" tvg-logo="https://img-zlr1.tv360.vn/image1/2021/07/01/15/1625129239161/48401c7a9ce3_640_360.png", HTVC Phim HD
+https://live.fptplay53.net/epzhd1/htvcmovieshd_vhls.smil/chunklist.m3u8
+#EXTINF:-1 tvg-id="oncine" group-title="Phim VN 1" tvg-logo="https://i.ytimg.com/vi/rwhsuTvSXxo/maxresdefault.jpg", ON Cine
+https://sgchill.io.vn/360/176/index.m3u8
+#EXTINF:-1 tvg-id="htvc-phim-truyen-hd" group-title="Phim VN 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/htvc-phim-truyen-hd/KenhCoBan", HTVC phim truyen HD
+https://xem.TruyenHinh.Click/CoBan/htvc-phim-truyen-hd/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="vtvcab10-on-cine-hd" group-title="Phim VN 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/vtvcab10-on-cine-hd/KenhCoBan", VTVcab10 - On Cine HD
+https://xem.TruyenHinh.Click/CoBan/vtvcab10-on-cine-hd/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 group-title="Radio 1" tvg-logo="https://admin.vov.gov.vn/UploadFolder/KhoTin/Images/UploadFolder/VOVVN/Images/sites/default/files/2024-02/vov1.jpg", VOV1
+http://media.kythuatvov.vn:7001/;stream/
+#EXTINF:-1 group-title="Radio 1", Radio Nhac Vang
+https://stream.zeno.fm/x2z45v7d84zuv
+#EXTINF:-1 group-title="Radio 1" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQ2ciKiAoMCxIOU3RhdGlvblByb2ZpbGUYgICQucnHqwsMogEEemVubw/image/", M Radio Viet Nam
+https://stream.zeno.fm/4q7y9hvkp2zuv
+#EXTINF:-1 group-title="Radio 1" tvg-logo="http://118.69.199.136/wp-content/uploads/2014/01/radio_online.jpg", Ca Mau
+http://tv.ctvcamau.vn/live/radio/radio.m3u8
+#EXTINF:-1 group-title="Radio 1" tvg-logo="https://foxxradio.com/upload/vi/1671787624.png.webp", VOV GT HN
+https://str.vov.gov.vn/vovlive/vovGTHN.sdp_aac/chunklist_w601606653.m3u8
+#EXTINF:-1 group-title="Radio 1" tvg-logo="https://foxxradio.com/upload/vi/1671787823.png.webp", VOV GT HCM
+https://str.vov.gov.vn/vovlive/vovGTHCM.sdp_aac/chunklist_w1213978008.m3u8
+#EXTINF:-1 group-title="Radio 1" tvg-logo="https://proxy.zeno.fm/content/stations/agxzfnplbm8tc3RhdHNyMgsSCkF1dGhDbGllbnQYgICQ2ciKiAoMCxIOU3RhdGlvblByb2ZpbGUYgIDQidjS_wkMogEEemVubw/image/", Radio DJ
+https://stream.zeno.fm/ehbutdfccm0uv
+#EXTINF:-1 tvg-id="Radio.NhacVangXua" group-title="Radio 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/Radio.NhacVangXua/Radio", Radio Nhac Vang Xua
+https://xem.TruyenHinh.Click/RadioVN/Radio.NhacVangXua/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="Radio.vov1" group-title="Radio 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/Radio.vov1/Radio", VOV1
+https://xem.TruyenHinh.Click/RadioVN/Radio.vov1/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="RadioQT.RFIVietnamien" group-title="Radio 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/RadioQT.RFIVietnamien/Radio", RFI Vietnamien
+https://xem.TruyenHinh.Click/RadioVN/RadioQT.RFIVietnamien/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="Radio.MRadioVN" group-title="Radio 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/Radio.MRadioVN/Radio", M Radio Viet Nam
+https://xem.TruyenHinh.Click/RadioVN/Radio.MRadioVN/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="Radio.CaMau" group-title="Radio 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/Radio.CaMau/Radio", Ca Mau
+https://xem.TruyenHinh.Click/RadioVN/Radio.CaMau/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="Radio.vovGTHCM" group-title="Radio 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/Radio.vovGTHCM/Radio", VOV GT HCM
+https://xem.TruyenHinh.Click/RadioVN/Radio.vovGTHCM/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="USA.Network.HDTV.(East).(USAHD).us" group-title="The thao" tvg-logo="https://xem.truyenhinh.click/Logo/USA.Network.HDTV.(East).(USAHD).us/DoiTac-BMT", USA_NetWork-FHD
+https://xem.TruyenHinh.Click/BMT/USA.Network.HDTV.(East).(USAHD).us/DoiTac.m3u8
+#EXTINF:-1 tvg-id="oninfotv" group-title="Thoi su 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/ONINFO.jpg", ON Info TV
+https://sgchill.io.vn/360/189/index.m3u8
+#EXTINF:-1 tvg-id="vinhlong1hd" group-title="Thoi su 1" tvg-logo="https://img-zlr1.tv360.vn/image1/2024/10/07/17/1728296900530/38c6e7b9cb86_640_360.png", THVL1
+https://live.fptplay53.net/epzch2/vinhlong1_abr.smil/chunklist_b4200000.m3u8
+#EXTINF:-1 tvg-id="sctv4hd" group-title="Thoi su 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/36/SCTV4.jpg", SCTV4 HD
+https://liveh12.seenow.vn/hls/SCTV4/03.m3u8
+#EXTINF:-1 tvg-id="htv7hd" group-title="Thoi su 1" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822381421/47d2615f6141_640_360.png", HTV7 HD
+https://vc.101vn.com/htv/htvcmb.php?id=256
+#EXTINF:-1 tvg-id="antvhd" group-title="Thoi su 1" tvg-logo="https://img-zlr1.tv360.vn/image1/2020_09_23/1600822516608/b33963dc0df8_640_360.png", ANTV HD
+https://live.fptplay53.net/fnxhd2/anninhtv_vhls.smil/chunklist_b5000000.m3u8
+#EXTINF:-1 tvg-id="vinh-long-1" group-title="Thoi su 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/vinh-long-1/KenhCoBan", Vinh Long 1
+https://xem.TruyenHinh.Click/CoBan/vinh-long-1/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="vtvcab-9-infotv-hd" group-title="Thoi su 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/vtvcab-9-infotv-hd/KenhCoBan", VTVcab 9 - InfoTV HD
+https://xem.TruyenHinh.Click/CoBan/vtvcab-9-infotv-hd/TuyetDoiKhongKinhDoanh.m3u8
+#EXTINF:-1 tvg-id="htv7-hd" group-title="Thoi su 2" group-logo="https://xem.truyenhinh.click/HoiQuanLogo/Images/HinhNhom.png" tvg-logo="https://xem.truyenhinh.click/Logo/htv7-hd/KenhCoBan", HTV7 HD
+https://xem.TruyenHinh.Click/CoBan/htv7-hd/TuyetDoiKhongKinhDoanh.m3u8
